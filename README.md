@@ -161,3 +161,4 @@ nvim   # triggers Lazy.nvim bootstrap and plugin install on first launch
 - **Grant Input Monitoring permissions to Karabiner-Elements:** System Settings → Privacy & Security → Input Monitoring → add Karabiner-Elements
 - **Install a Nerd Font** (e.g., JetBrains Mono Nerd Font) and set it as the terminal font
 - **Start AeroSpace and skhd services:** AeroSpace has `start-at-login = true` in `.aerospace.toml`, but skhd may need `brew services start skhd`
+<!-- run-through test 2 -->
